@@ -534,9 +534,23 @@
       ]
     },
     "src-054": {
-      "hash": "d42e9b3980230856fa59",
+      "hash": "2db28cc9992f131c2e87",
       "lines": [
-        "One moment, please..."
+        "Applied Reverse Engineering: Crude T E for Control-Flow Tracing - Reverse Engineering",
+        "The idea of inducing faults with sentinels by patching code sections at runtime predates most of us. Fault injection for code tracing goes back to early software emulation and debugging in the 80s and 90s. Single-steppin",
+        "Daax",
+        "R D @ Company, Inc.",
+        "Nick Peterson",
+        "Anti-Cheat Engineer @ Riot Games",
+        "Aidan Khoury",
+        "Applied Reverse Engineering: Crude T&#038;E for Control-Flow Tracing",
+        "The Need for CFT",
+        "Modern Landscape",
+        "T&E for Branch Tracing",
+        "Architecture",
+        "— Disassembly",
+        "— Catching Exceptions without VEH or SEH",
+        "— PE Parsing"
       ]
     },
     "src-056": {
