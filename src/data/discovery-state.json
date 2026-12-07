@@ -27,9 +27,9 @@
       ]
     },
     "src-004": {
-      "hash": "61504db6d5ae75b247e3",
+      "hash": "1afe96e197ea928c1d36",
       "lines": [
-        "ACE-BASE.sys – Vulnerable Driver Hashes | LOLDrivers",
+        "ACE-BASE.sys – Vulnerable Driver Hashes",
         "ACE-BASE.sys is a known vulnerable driver abused for BYOVD. Get hashes, detection rules and blocklist guidance. CVE: CVE-2024-22830.",
         "ACE-BASE.sys",
         "Block ACE-BASE.sys across your endpoints",
