@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0.0",
-  "syncedAt": "2026-12-07T19:49:58.334Z",
+  "syncedAt": "2026-12-07T20:47:23.027Z",
   "sources": [
     {
       "id": "secret-club",
@@ -19091,23 +19091,24 @@
     }
   ],
   "digest": {
-    "generatedAt": "2026-11-30T20:15:44.044Z",
-    "from": "2026-11-23T19:14:58.223Z",
-    "to": "2026-11-30T20:15:44.044Z",
+    "generatedAt": "2026-12-07T20:47:23.167Z",
+    "from": "2026-11-30T20:15:44.044Z",
+    "to": "2026-12-07T20:47:23.167Z",
     "addedIds": [],
     "changeIds": [
-      "change-22143df91b7805794860",
-      "change-2a96fd8f30326b4c11b8",
-      "change-492b0971bb884099032c",
-      "change-c5e3d12f846f1972bf4d",
-      "change-dc460f7d214cdc2e6b1f",
-      "change-de729bb421bff78a15c6",
-      "change-f1ea01f570cddf8c9598"
+      "change-0c647c23645fa15f1160",
+      "change-3c537e9b5144d42b1c28",
+      "change-82ab58e4a0e4cb2f338a",
+      "change-86e6392bbf76621496a4",
+      "change-9527f4d1fdbace7aa092",
+      "change-a18092b7885f912838a8",
+      "change-a4a010d47a42fb3bb194"
     ],
     "blockedSourceIds": [
       "guidedhacking",
       "src-036",
-      "src-037"
+      "src-037",
+      "unknowncheats"
     ]
   }
 }
