@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0.0",
-  "syncedAt": "2026-12-21T15:40:42.138Z",
+  "syncedAt": "2026-12-21T16:52:54.302Z",
   "sources": [
     {
       "id": "secret-club",
@@ -19268,18 +19268,18 @@
     }
   ],
   "digest": {
-    "generatedAt": "2026-12-15T03:39:09.808Z",
-    "from": "2026-12-07T20:47:23.167Z",
-    "to": "2026-12-15T03:39:09.808Z",
+    "generatedAt": "2026-12-21T16:52:54.511Z",
+    "from": "2026-12-15T03:39:09.808Z",
+    "to": "2026-12-21T16:52:54.511Z",
     "addedIds": [],
     "changeIds": [
-      "change-adf0c32c7bff9e61adf8",
-      "change-cf74fe67d9cace7487b1",
-      "change-f31c3201bb639ce3817a"
+      "change-29fe43e6bf208f0a9c66",
+      "change-2ae21afa7f7620cb5ad8",
+      "change-7bd5c9c316b167ee5d25",
+      "change-ed3d2f02e163fc55c0a4"
     ],
     "blockedSourceIds": [
       "guidedhacking",
-      "src-005",
       "src-036",
       "src-037"
     ]
